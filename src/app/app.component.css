@@ -1,0 +1,53 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+}
+.app-header {
+    /* stick to top */
+    background-color: blueviolet;
+    height: 60px;
+    border-bottom: 1px solid #ddd;
+    position: fixed;
+    display: flex;
+    z-index: 0;
+    top: 0; 
+    left: 0;
+    right: 0;
+}
+
+.app-body {
+    display: flex;
+    flex: 1;
+}
+
+.app-side-nav {
+    /* stick to left */
+    background: teal;
+    width: 240px;
+    height: 520px;
+}
+
+.app-content {
+    background-color: greenyellow;
+    display: flex;
+}
+
+.app-footer {
+    background-color: red;
+    width: 1250px;
+    height: 100px;
+}
+
+@media (max-width:768px) {
+ .app-side-nav {
+    /* stick to left */
+    top: 60px;
+    height: calc(100vh-100px);
+}
+   
+}
